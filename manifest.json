@@ -1,0 +1,21 @@
+{
+  "name": "GREY FINANCE",
+  "short_name": "GREY FINANCE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101719",
+  "theme_color": "#101719",
+  "description": "Control personal de finanzas en CLP",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
